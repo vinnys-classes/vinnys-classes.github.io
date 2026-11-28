@@ -223,6 +223,8 @@ You can locate course content by scrolling, or by using the outline in the upper
 | Date | Lecture | HW Due | Useful Stuff |
 |:-----|:-------|:-----|:-----|
 | Nov 9th | Exams back and then [Simple Linear Regression](../notes/slr.pdf)
+| Nov 11th | Simple Linear Regression continued ||
+| Nov 13th | Finish simple linear regression and worksheet | 
 
 
 ### Week 14

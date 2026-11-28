@@ -233,6 +233,9 @@ You can locate course content by scrolling, or by using the outline in the upper
 | Date | Lecture | HW Due | Useful Stuff |
 |:-----|:-------|:-----|:-----|
 | Nov 9th | Exams back and then [Simple Linear Regression](../notes/slr.pdf)
+| Nov 11th | Simple Linear Regression continued ||
+| Nov 13th | Finish simple linear regression and worksheet | 
+
 
 
 <hr style="border:2px solid grey">
@@ -243,3 +246,5 @@ You can locate course content by scrolling, or by using the outline in the upper
 | Date | Lecture | HW Due | Useful Stuff |
 |:-----|:-------|:-----|:-----|
 | Nov 16th | Finish Linear Regression and then [SLR with indicators](../notes/regression_with_indicators_cofc.pdf) | | [Article on extrapolating pop growth to doomsday scenario](https://reason.com/2026/11/13/human-extinction-scheduled-forhuh-how-about-that-today/)
+| Nov 18th | Work on regression some more | ||
+| Nov 20th | [Multiple Linear Regression Lab and Notes](../notes/mulitple_regression.pdf)
