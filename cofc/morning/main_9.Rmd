@@ -37,7 +37,8 @@ It'll be the full 50 minutes. You may bring a notecard and a calculator. If you 
 Exam 1 | [Study Guide](../notes/exam_1_study_guide_104.pdf) | Sept 18th |
 Exam 2 | [Study Guide Exam 2](../exam/exam_2_overview_cofc.pdf) | October 30th |
 Final  | [Study Guide Final Exam](../notes/final_outline_cofc.pdf) | December 7th at 8am |
-|| [t-test practice problems for the final](../exam/prace_for_mean_hypo_t_tests.pdf)| |
+|| [t-test practice problems for the final](../exam/prace_for_mean_hypo_t_tests.pdf)|  Solutions coming Tuesday|
+|| [Regression practice problems for the final](../exam/prace_for_regression.pdf) |  Solutions coming Tuesday| 
 
 <hr style="border:3px solid black">
 
