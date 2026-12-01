@@ -1,0 +1,85 @@
+---
+title: "Homework 1: Boxplots"
+output: pdf_document
+date: "2026-08-23"
+---
+
+Please answer the questions to the best of your ability. Please do not use AI but try your hardest on your own. The point of homework is practice, not getting the correct answer. Please come to office hours or set up a time to meet with me if you have questions!
+
+## Question 1
+Please answer the following questions using the data....
+
+5, 8, 10, 10, 11, 12, 12, 15, 16
+
+#### A
+
+Please find the five number summary of the data. That is, please find the minimum, maximum, the median, Q$_1$ and Q$_3$ (the first and third quartile). 
+
+
+#### B
+
+Please draw the associated boxplot with the above data. Please try to draw it to scale
+
+#### C
+
+Is the boxplot you drew symmetric or skewed? If it's skewed what direction is it skewed?
+
+#### D
+
+Is there outliers in the data? If so please identify them. 
+
+
+# 2
+
+We are now going to change the data that was in question 1 by adding another (very large) data point. 
+
+
+5, 8, 10, 10, 11, 12, 12, 15, 16, 142
+
+
+#### A
+
+Please find the five number summary of this new data. That is, please find the minimum, maximum, the median, Q$_1$ and Q$_3$ (the first and third quartile). 
+
+
+#### B
+
+Please draw the associated boxplot with the new data. Please try to draw it to scale.
+
+
+
+#### C
+
+Is the boxplot you drew symmetric or skewed? If it's skewed what direction is it skewed?
+
+#### D
+
+Is there outliers in the data? If so please identify them. 
+
+
+#### E
+
+Please comment on how the boxplot you just drew differs from the boxplot in question 1. Please also comment on what is similar. 
+
+
+# Question 3
+
+
+Please draw a histogram of the data from question 1. I suggest making the x-axis spaced by 2's starting at 0. 
+
+
+# Question 4
+
+Shifting topics some now.....Think about out class. If I wanted to split the classroom into subpopulations, what way could I divide the classroom? Basically, suggest ways to split students apart. For example, sex (M vs F) is an easily identifable one. I would like you to propose three different ways.
+
+#### Proposal 1
+
+
+#### Proposal 2
+
+
+#### Proposal 3
+
+
+
+
