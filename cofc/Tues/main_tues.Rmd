@@ -71,7 +71,7 @@ Exam 1 | [Study Guide](../notes/exam_1_study_guide_104.pdf) | Sept 22nd |
 Exam 2 | [Study Guide Exam 2](../exam/exam_2_overview_cofc_teusday.pdf)  | Nov 5th |
 Final  | [Study Guide Final Exam](../notes/final_outline_cofc_tuesday.pdf) | December 5th at 1pm |
 || [t-test practice problems for the final](../exam/prace_for_mean_hypo_t_tests.pdf)|  Solutions coming Tuesday|
-|| [Regression practice problems for the final](../exam/prace_for_regression.pdf) |  Solutions coming Tuesday| 
+|| [Regression practice problems for the final](../eprace_for_regression_tuesday_actually.pdf) |  Solutions coming Tuesday| 
 
 <hr style="border:3px solid black">
 
