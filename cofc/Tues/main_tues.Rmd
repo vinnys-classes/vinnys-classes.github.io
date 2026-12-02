@@ -33,7 +33,7 @@ NOTE A big part of why I taught sampling techniques *after* you collected your d
 |Somewhere Over the Rainbow: An Empirical Assessment of Quantitative Colormaps| Yang Liu & Jeffrey Heer | Conference on Human Factors in Computing Systems Proceedings | 2018 | 09/01 |
 |Science and Statistics | George Box | Journal of the American Statistical Association | 1976 | Oct 1st |
 |ASA Statement on Statistical Significance and P-Values| Wassertein et al | The American Statistician | 2016 | Oct 22nd | |
-
+| [ASA quiz solutions](../exam/read_quiz_p_value_statement_with_sols.pdf)
 <hr style="border:3px solid black">
 
 
